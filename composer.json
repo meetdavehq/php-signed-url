@@ -1,0 +1,33 @@
+{
+  "name": "meetdavehq/php-signed-url",
+  "description": "HMAC-signed temporary URLs for PHP — expiring download links, magic login, secure callbacks",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["signed-url", "hmac", "temporary-url", "security", "saas", "download", "php"],
+  "homepage": "https://meetdave.space",
+  "authors": [
+    {
+      "name": "Dave",
+      "email": "olumefundavid@gmail.com",
+      "homepage": "https://meetdave.space",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/meetdavehq/php-signed-url/issues",
+    "source": "https://github.com/meetdavehq/php-signed-url"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Meetdavehq\\SignedUrl\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Meetdavehq\\SignedUrl\\Tests\\": "tests/"
+    }
+  }
+}
