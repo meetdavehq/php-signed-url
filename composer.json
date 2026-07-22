@@ -1,6 +1,6 @@
 {
   "name": "meetdavehq/php-signed-url",
-  "description": "HMAC-signed temporary URLs for PHP — expiring download links, magic login, secure callbacks",
+  "description": "Problem: insecure ad-hoc download tokens. Solution: HMAC-signed temporary URLs with expiry for PHP (invoices, magic links, shares).",
   "type": "library",
   "license": "MIT",
   "keywords": ["signed-url", "hmac", "temporary-url", "security", "saas", "download", "php"],

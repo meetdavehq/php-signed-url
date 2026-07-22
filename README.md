@@ -7,19 +7,19 @@
 [![Portfolio](https://img.shields.io/badge/portfolio-meetdave.space-purple)](https://meetdave.space)
 [![GitHub](https://img.shields.io/badge/GitHub-meetdavehq-181717?logo=github)](https://github.com/meetdavehq)
 
-> **PHP package:** HMAC-signed temporary URLs — expiring invoice downloads, magic login links, and secure share links without a database.
+> **PHP package:** HMAC-signed temporary URLs for expiring invoice downloads, magic login links, and secure share links — no database required for the signature.
 
 ---
 
-## Source of the problem (real life)
+## About
 
-SaaS apps need “open this PDF for 15 minutes” or “reset password once” links. People invent ad-hoc tokens, forget expiry checks, or sign only part of the URL so attackers swap query params.
+| | |
+|---|---|
+| **Problem** | SaaS needs short-lived download / reset / share links. Teams invent ad-hoc tokens, forget expiry, or sign only part of the URL so attackers can swap query params. |
+| **Solution** | HMAC-sign the **path + sorted query** with an `expires` timestamp. `isValid()` fails on tamper or expiry. Framework-agnostic (Laravel-style temporary signed URLs without Laravel). |
+| **Full write-up** | [ABOUT.md](ABOUT.md) |
 
-**Sources:**
-
-- [SO — How to create a temporary URL for a file](https://stackoverflow.com/questions/1304504/how-to-create-a-temporary-url-for-a-file)
-- [SO — Best way to generate a temporary URL](https://stackoverflow.com/questions/15129104/what-is-the-best-way-to-generate-a-temporary-url)
-- Laravel’s `temporarySignedRoute` pattern (same idea, framework-agnostic here)
+**Sources:** [temporary file URL](https://stackoverflow.com/questions/1304504/how-to-create-a-temporary-url-for-a-file) · [temporary URL patterns](https://stackoverflow.com/questions/15129104/what-is-the-best-way-to-generate-a-temporary-url)
 
 ## Installation
 
